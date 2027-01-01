@@ -22,17 +22,19 @@ jobs:
           java-version: '17'
 
 
+            
       - name: Подготовить Android SDK
-        run: |
+        run:
+          export ANDROID_HOME="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH"
           yes | sdkmanager --licenses
           sdkmanager "platforms;android-35" "build-tools;35.0.0"
-          
 
       - name: Создать Android проект
         run: |
           mkdir -p app/src/main/assets
           mkdir -p app/src/main/java/com/izop/game
-
+                  
           cp index.html app/src/main/assets/
           cp manifest.json app/src/main/assets/
 
