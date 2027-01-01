@@ -1,0 +1,17 @@
+
+{
+  "name": "Izop",
+  "short_name": "Izop",
+  "description": "Izop application",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
